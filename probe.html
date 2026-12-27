@@ -20,7 +20,7 @@
     <link rel="icon" type="image/png" href="imgs/favicon.png">
     <link rel="stylesheet" href="index.css">
 <script>
-(function(){var p=new URLSearchParams(location.search);var H=p.get("hide");if(H){var st=document.createElement("style");st.textContent=H.split(",").map(function(id){return "#"+id+"{display:none !important}";}).join("");document.head.appendChild(st);}var P=p.get("panel");if(P==="0"){var st3=document.createElement("style");st3.textContent=".hero-content::before,.hero-love::before{display:none !important}";document.head.appendChild(st3);}var B=p.get("blank");if(B){var st2=document.createElement("style");st2.textContent=".hero-kicker,.hero-title,.hero-text,.hero-love{visibility:hidden !important}";document.head.appendChild(st2);}})();
+(function(){var p=new URLSearchParams(location.search);var H=p.get("hide");if(H){var st=document.createElement("style");st.textContent=H.split(",").map(function(id){return "#"+id+"{display:none !important}";}).join("");document.head.appendChild(st);}var V=p.get("variant");if(V==="dark"){var st4=document.createElement("style");st4.textContent=".hero-kicker,.hero-title,.hero-text,.hero-love{color:#4a1226 !important;text-shadow:0 1px 2px rgba(255,255,255,.9),0 2px 10px rgba(255,255,255,.75) !important}#home{background-image:url(\"imgs/hero.jpg\") !important}";document.head.appendChild(st4);}var P=p.get("panel");if(P==="0"){var st3=document.createElement("style");st3.textContent=".hero-content::before,.hero-love::before{display:none !important}";document.head.appendChild(st3);}var B=p.get("blank");if(B){var st2=document.createElement("style");st2.textContent=".hero-kicker,.hero-title,.hero-text,.hero-love{visibility:hidden !important}";document.head.appendChild(st2);}})();
 </script>
 </head>
 
@@ -645,7 +645,7 @@ window.addEventListener("load",function(){
   for(var i=0;i<all.length;i++){var el=all[i];var b=el.getBoundingClientRect();if(b.width===0&&b.height===0)continue;if(b.right>vw+1||b.left<-1)out.push(el.tagName);}
   rep.overflowCount=out.length;
   var pre=document.createElement("pre");pre.id="__report";pre.textContent=JSON.stringify(rep);document.body.appendChild(pre);
- },1500);
+ },4500);
 });
 </script>
 

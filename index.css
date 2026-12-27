@@ -272,13 +272,22 @@ nav {
 
     overflow: hidden;
 
-    background-image: url("imgs/hero.jpg");
+    background-image:
+        linear-gradient(
+            90deg,
+            rgba(84, 22, 48, 0.74) 0%,
+            rgba(84, 22, 48, 0.58) 20%,
+            rgba(84, 22, 48, 0.34) 40%,
+            rgba(84, 22, 48, 0.12) 52%,
+            rgba(84, 22, 48, 0) 60%
+        ),
+        url("imgs/hero.jpg");
 
-    background-size: cover;
+    background-size: cover, cover;
 
-    background-position: center center;
+    background-position: center center, center center;
 
-    background-repeat: no-repeat;
+    background-repeat: no-repeat, no-repeat;
 
     background-color: #f3aec5;
 
@@ -302,41 +311,6 @@ nav {
     margin: 0 auto;
 }
 
-/* Soft feathered panel behind the hero text only.
-   The photo itself is untouched; this sits behind the words and fades
-   out well before the edges of the image. */
-.hero-content::before {
-    content: "";
-
-    position: absolute;
-
-    z-index: -1;
-
-    inset: -100px -150px;
-
-    background: linear-gradient(
-        90deg,
-        rgba(84, 22, 48, 0.70) 0%,
-        rgba(84, 22, 48, 0.62) 45%,
-        rgba(84, 22, 48, 0.46) 100%
-    );
-
-    -webkit-mask-image: radial-gradient(
-        50% 50% at 50% 50%,
-        #000 92%,
-        rgba(0, 0, 0, 0.6) 96%,
-        transparent 100%
-    );
-
-    mask-image: radial-gradient(
-        50% 50% at 50% 50%,
-        #000 92%,
-        rgba(0, 0, 0, 0.6) 96%,
-        transparent 100%
-    );
-
-    pointer-events: none;
-}
 
 
 /* Small heading */
@@ -422,8 +396,8 @@ nav {
 
     z-index: 2;
 
-    right: 8%;
-    bottom: 18%;
+    left: 8%;
+    bottom: 14%;
 
     padding: 10px 22px;
 
@@ -433,26 +407,9 @@ nav {
 
     font-weight: 500;
 
-    text-shadow: 0 1px 3px rgba(45, 8, 26, 0.95), 0 2px 16px rgba(45, 8, 26, 0.8), 0 0 30px rgba(45, 8, 26, 0.5);
+    text-shadow: 0 1px 3px rgba(45, 8, 26, 0.95), 0 2px 14px rgba(45, 8, 26, 0.85), 0 0 28px rgba(45, 8, 26, 0.6);
 }
 
-.hero-love::before {
-    content: "";
-
-    position: absolute;
-
-    z-index: -1;
-
-    inset: -10px -18px;
-
-    background: rgba(84, 22, 48, 0.72);
-
-    -webkit-mask-image: radial-gradient(50% 50% at 50% 50%, #000 84%, rgba(0, 0, 0, 0.6) 94%, transparent 100%);
-
-    mask-image: radial-gradient(50% 50% at 50% 50%, #000 84%, rgba(0, 0, 0, 0.6) 94%, transparent 100%);
-
-    pointer-events: none;
-}
 
 /* =====================================================
    ABOUT US
@@ -1044,11 +1001,19 @@ footer {
            Change 55% if you want to
            move the image left/right.
         */
-        background-image: url("imgs/hero.jpg");
+        background-image:
+            linear-gradient(
+                180deg,
+                rgba(84, 22, 48, 0.74) 0%,
+                rgba(84, 22, 48, 0.52) 32%,
+                rgba(84, 22, 48, 0.22) 55%,
+                rgba(84, 22, 48, 0) 70%
+            ),
+            url("imgs/hero.jpg");
 
-        background-size: cover;
+        background-size: cover, cover;
 
-        background-position: 55% center;
+        background-position: center center, 55% center;
 
         align-items: flex-start;
 
@@ -1061,30 +1026,6 @@ footer {
         text-align: center;
     }
 
-    .hero-content::before {
-        inset: -34px -34px;
-
-        background: linear-gradient(
-            180deg,
-            rgba(84, 22, 48, 0.62) 0%,
-            rgba(84, 22, 48, 0.58) 60%,
-            rgba(84, 22, 48, 0.54) 100%
-        );
-
-        -webkit-mask-image: radial-gradient(
-            50% 50% at 50% 50%,
-            #000 84%,
-            rgba(0, 0, 0, 0.5) 93%,
-            transparent 100%
-        );
-
-        mask-image: radial-gradient(
-            50% 50% at 50% 50%,
-            #000 84%,
-            rgba(0, 0, 0, 0.5) 93%,
-            transparent 100%
-        );
-    }
 
     .hero-kicker {
         margin-bottom: 20px;
