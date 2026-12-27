@@ -1004,10 +1004,10 @@ footer {
         background-image:
             linear-gradient(
                 180deg,
-                rgba(84, 22, 48, 0.74) 0%,
-                rgba(84, 22, 48, 0.52) 32%,
-                rgba(84, 22, 48, 0.22) 55%,
-                rgba(84, 22, 48, 0) 70%
+                rgba(84, 22, 48, 0.80) 0%,
+                rgba(84, 22, 48, 0.62) 32%,
+                rgba(84, 22, 48, 0.30) 55%,
+                rgba(84, 22, 48, 0) 72%
             ),
             url("imgs/hero.jpg");
 
