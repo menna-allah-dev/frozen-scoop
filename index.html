@@ -1,0 +1,630 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta
+        name="description"
+        content="Frozen Scoop - Delicious handcrafted ice cream made with love."
+    >
+
+    <meta name="author" content="Frozen Scoop">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="theme-color" content="#f3aec5">
+
+    <title>Frozen Scoop | Ice Cream Made With Love</title>
+
+    <link rel="icon" type="image/png" href="imgs/favicon.png">
+    <link rel="stylesheet" href="index.css">
+</head>
+
+
+<body>
+
+    <!-- =========================================
+         NAVIGATION
+    ========================================== -->
+
+    <nav aria-label="Main">
+
+        <!-- Logo -->
+        <a href="#home" class="logo">
+            <img
+                src="imgs/logo.jpg"
+                alt="Frozen Scoop Logo"
+                width="95"
+                height="80"
+            >
+        </a>
+
+
+        <!-- Navigation links -->
+        <div class="nav-links">
+
+            <a
+                href="#home"
+                class="active"
+            >
+                Home
+            </a>
+
+            <a href="#about-us">
+                About Us
+            </a>
+
+            <a href="#flavours">
+                Flavours
+            </a>
+
+            <a href="#contact-us">
+                Contact Us
+            </a>
+
+        </div>
+
+
+        <!-- Navigation icons -->
+        <div class="nav-icons">
+
+            <button
+                type="button"
+                class="nav-icon"
+                aria-label="Search"
+                id="searchButton"
+            >
+                🔍
+            </button>
+
+            <button
+                type="button"
+                class="nav-icon"
+                aria-label="Favorites"
+                id="favoriteButton"
+            >
+                ♡
+            </button>
+
+            <button
+                type="button"
+                class="nav-icon"
+                aria-label="Shopping cart"
+                id="cartButton"
+            >
+                🛒
+                <span id="cartCount">0</span>
+            </button>
+
+        </div>
+
+    </nav>
+
+
+    <main>
+
+
+        <!-- =========================================
+             HOME / HERO
+        ========================================== -->
+
+        <section id="home">
+
+            <!-- Hero text -->
+            <div class="hero-content">
+
+                <p class="hero-kicker">
+                    Delightful Creamy
+                </p>
+
+
+                <h1 class="hero-title">
+
+                    <span>
+                        ICE
+                    </span>
+
+                    <span>
+                        CREAM
+                    </span>
+
+                </h1>
+
+
+                <p class="hero-text">
+                    Indulge in our handcrafted ice cream
+                    made with rich ingredients, bold
+                    flavours, and pure creamy bliss.
+                </p>
+
+
+                <a href="#flavours" class="btn hero-btn" id="buyNowButton">
+                    Buy Now
+                </a>
+
+            </div>
+
+            <!-- Made with love -->
+            <div class="hero-love">
+
+                <span>
+                    Made With Love!
+                </span>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- =========================================
+             ABOUT US
+        ========================================== -->
+
+        <section id="about-us">
+
+            <h2>
+                OUR STORY
+            </h2>
+
+
+            <p>
+                Frozen Scoop began with a simple dream
+                — to make ice cream that feels truly special.
+                What started as small-batch recipes made with
+                fresh fruits and rich, creamy bases has grown
+                into a brand built on passion and creativity.
+
+                From the way we churn our ice cream to the way
+                we serve it, we focus on creating moments that
+                feel comforting, joyful, and undeniably special.
+            </p>
+
+
+            <a href="#flavours" class="btn about-btn">
+                Taste Our Magic
+            </a>
+
+        </section>
+
+
+
+        <!-- =========================================
+             FLAVOURS
+        ========================================== -->
+
+        <section id="flavours">
+
+            <h2>
+                FLAVOURS
+            </h2>
+
+
+            <!-- Strawberry -->
+            <div class="ice-cream">
+
+                <img
+                    src="imgs/ice1.jpg"
+                    alt="Strawberry ice cream"
+                    width="480"
+                    height="431"
+                    loading="lazy"
+                    decoding="async"
+                >
+
+                <h3>
+                    Strawberry Dream
+                </h3>
+
+                <p>
+                    Fresh strawberry ice cream
+                    with a sweet creamy taste.
+                </p>
+
+                <p class="price">
+                    60 EGP
+                </p>
+
+                <button
+                    type="button"
+                    class="add-to-cart"
+                    data-name="Strawberry Dream"
+                    data-price="60"
+                >
+                    Add to Cart
+                </button>
+
+            </div>
+
+
+            <!-- Chocolate -->
+            <div class="ice-cream">
+
+                <img
+                    src="imgs/ice2.jpg"
+                    alt="Chocolate ice cream"
+                    width="480"
+                    height="431"
+                    loading="lazy"
+                    decoding="async"
+                >
+
+                <h3>
+                    Chocolate Bliss
+                </h3>
+
+                <p>
+                    Smooth classic Chocolate made
+                    with rich creamy goodness.
+                </p>
+
+                <p class="price">
+                    70 EGP
+                </p>
+
+                <button
+                    type="button"
+                    class="add-to-cart"
+                    data-name="Chocolate Bliss"
+                    data-price="70"
+                >
+                    Add to Cart
+                </button>
+
+            </div>
+
+
+            <!-- Pistachio -->
+            <div class="ice-cream">
+
+                <img
+                    src="imgs/ice3.jpg"
+                    alt="Pistachio ice cream"
+                    width="480"
+                    height="431"
+                    loading="lazy"
+                    decoding="async"
+                >
+
+                <h3>
+                    Pistachio
+                </h3>
+
+                <p>
+                    Deep pistachio flavour for
+                    true pistachio lovers.
+                </p>
+
+                <p class="price">
+                    110 EGP
+                </p>
+
+                <button
+                    type="button"
+                    class="add-to-cart"
+                    data-name="Pistachio"
+                    data-price="110"
+                >
+                    Add to Cart
+                </button>
+
+            </div>
+
+
+            <!-- Mango -->
+            <div class="ice-cream">
+
+                <img
+                    src="imgs/ice4.jpg"
+                    alt="Mango ice cream"
+                    width="480"
+                    height="431"
+                    loading="lazy"
+                    decoding="async"
+                >
+
+                <h3>
+                    Mango Magic
+                </h3>
+
+                <p>
+                    Sweet and refreshing mango
+                    ice cream made with juicy mangoes.
+                </p>
+
+                <p class="price">
+                    90 EGP
+                </p>
+
+                <button
+                    type="button"
+                    class="add-to-cart"
+                    data-name="Mango Magic"
+                    data-price="90"
+                >
+                    Add to Cart
+                </button>
+
+            </div>
+
+
+            <!-- Berry -->
+            <div class="ice-cream">
+
+                <img
+                    src="imgs/ice5.jpg"
+                    alt="Berry ice cream"
+                    width="480"
+                    height="431"
+                    loading="lazy"
+                    decoding="async"
+                >
+
+                <h3>
+                    Berry Love
+                </h3>
+
+                <p>
+                    Creamy berry ice cream
+                    bursting with fruity flavour.
+                </p>
+
+                <p class="price">
+                    100 EGP
+                </p>
+
+                <button
+                    type="button"
+                    class="add-to-cart"
+                    data-name="Berry Love"
+                    data-price="100"
+                >
+                    Add to Cart
+                </button>
+
+            </div>
+
+
+            <!-- Lemon -->
+            <div class="ice-cream">
+
+                <img
+                    src="imgs/ice6.jpg"
+                    alt="Lemon ice cream"
+                    width="480"
+                    height="431"
+                    loading="lazy"
+                    decoding="async"
+                >
+
+                <h3>
+                    Lemon With Mint
+                </h3>
+
+                <p>
+                    Creamy Lemon ice cream
+                    with a delicious mint finish.
+                </p>
+
+                <p class="price">
+                    50 EGP
+                </p>
+
+                <button
+                    type="button"
+                    class="add-to-cart"
+                    data-name="Lemon With Mint"
+                    data-price="50"
+                >
+                    Add to Cart
+                </button>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- =========================================
+             CONTACT US
+        ========================================== -->
+
+        <section id="contact-us">
+
+            <div class="contact-container">
+
+
+                <!-- Contact information -->
+                <div class="contact-info">
+
+                    <h2>
+                        CONTACT US
+                    </h2>
+
+
+                    <p class="contact-intro">
+                        Have a question, a special request,
+                        or just want to say hello?
+                        We'd love to hear from you! 🍦
+                    </p>
+
+
+                    <!-- Location -->
+                    <div class="contact-item">
+
+                        <span aria-hidden="true">
+                            📍
+                        </span>
+
+                        <div>
+
+                            <h3>
+                                Visit Us
+                            </h3>
+
+                            <p>
+                                AlRehab, New Cairo, Egypt
+                            </p>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- Phone -->
+                    <div class="contact-item">
+
+                        <span aria-hidden="true">
+                            📞
+                        </span>
+
+                        <div>
+
+                            <h3>
+                                Call Us
+                            </h3>
+
+                            <p>
+                                +20 100 000 0000
+                            </p>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- Email -->
+                    <div class="contact-item">
+
+                        <span aria-hidden="true">
+                            ✉️
+                        </span>
+
+                        <div>
+
+                            <h3>
+                                Email Us
+                            </h3>
+
+                            <p>
+                                hello@frozenscoop.com
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+
+                <!-- Contact form -->
+                <form
+                    class="contact-form"
+                    id="contactForm"
+                    action="mailto:menaabdelhamed94@gmail.com"
+                    method="post"
+                    enctype="text/plain"
+                >
+
+                    <h3>
+                        Send Us a Message 💌
+                    </h3>
+
+
+                    <div class="input-group">
+
+                        <label for="name">
+                            Your Name
+                        </label>
+
+                        <input
+                            type="text"
+                            id="name"
+                            name="name"
+                            placeholder="Enter your name"
+                            autocomplete="name"
+                            required
+                        >
+
+                    </div>
+
+
+                    <div class="input-group">
+
+                        <label for="email">
+                            Your Email
+                        </label>
+
+                        <input
+                            type="email"
+                            id="email"
+                            name="email"
+                            placeholder="Enter your email"
+                            autocomplete="email"
+                            required
+                        >
+
+                    </div>
+
+
+                    <div class="input-group">
+
+                        <label for="message">
+                            Your Message
+                        </label>
+
+                        <textarea
+                            id="message"
+                            name="message"
+                            rows="5"
+                            placeholder="Write your message..."
+                            required
+                        ></textarea>
+
+                    </div>
+
+
+                    <button
+                        type="submit"
+                    >
+                        Send Message
+                    </button>
+
+                    <p class="form-note">
+                        This demo form opens your own email app
+                        with the message ready to send. Nothing
+                        is sent from the site itself.
+                    </p>
+
+                </form>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+
+    <!-- =========================================
+         FOOTER
+    ========================================== -->
+
+    <footer>
+
+        <p>
+            © 2026 Frozen Scoop.
+            Made with love 🍦💕
+        </p>
+
+    </footer>
+
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+
+</body>
+
+</html>
